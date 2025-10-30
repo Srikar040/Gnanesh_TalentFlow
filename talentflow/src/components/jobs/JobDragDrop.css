@@ -1,0 +1,32 @@
+.job-drag-item {
+  position: relative;
+  cursor: grab;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.job-drag-item.dragging {
+  opacity: 0.5;
+  cursor: grabbing;
+}
+
+.job-drag-item.drop-over {
+  border-color: #6366f1;
+  background-color: #f0f4ff;
+}
+
+.drag-handle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  cursor: grab;
+  padding: 5px;
+  font-size: 16px;
+  user-select: none;
+}
+
+.job-drag-item.dragging .drag-handle {
+  cursor: grabbing;
+}

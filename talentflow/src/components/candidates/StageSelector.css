@@ -1,0 +1,76 @@
+.stage-selector {
+  position: relative;
+  display: inline-block;
+}
+
+.stage-selector-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-left: 4px solid #3b82f6;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 120px;
+  justify-content: space-between;
+}
+
+.stage-selector-trigger:hover {
+  background: #f9fafb;
+}
+
+.dropdown-arrow {
+  font-size: 0.75rem;
+  color: #6b7280;
+  transition: transform 0.2s;
+}
+
+.stage-selector.open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.stage-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  margin-top: 0.25rem;
+  overflow: hidden;
+}
+
+.stage-option {
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background: none;
+  border: none;
+  border-left: 4px solid;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.stage-option:hover {
+  background: #f9fafb;
+}
+
+.stage-option.selected {
+  font-weight: 600;
+}
+
+/* Stage-specific colors */
+.stage-option[style*="blue"] { border-left-color: #3b82f6; background-color: #eff6ff; color: #1e40af; }
+.stage-option[style*="yellow"] { border-left-color: #eab308; background-color: #fefce8; color: #854d0e; }
+.stage-option[style*="pink"] { border-left-color: #ec4899; background-color: #fdf2f8; color: #be185d; }
+.stage-option[style*="green"] { border-left-color: #10b981; background-color: #f0fdf4; color: #047857; }
+.stage-option[style*="red"] { border-left-color: #ef4444; background-color: #fef2f2; color: #991b1b; }
